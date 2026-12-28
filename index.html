@@ -40,8 +40,8 @@
 <p>
   <a href="allure/index.html">Allure report →</a>
   · <a href="playwright-report/index.html">Playwright HTML report →</a>
-   · <a href="https://github.com/BRLorena/e2e_finance_app/actions/runs/52133665288">GitHub Actions run</a>
-  · <small>generated at 2026-12-27 15:58 UTC</small>
+   · <a href="https://github.com/BRLorena/e2e_finance_app/actions/runs/52372878468">GitHub Actions run</a>
+  · <small>generated at 2026-12-28 19:55 UTC</small>
 </p>
 
 <p>1 failure(s) · confidence threshold <b>0.6</b> · informational only (no verdict fails the job)</p>
@@ -52,26 +52,28 @@
 <tbody>
 <tr>
   <td><span class="tag flaky">🎲 flaky</span></td>
-  <td>User Registration and Authentication › Create Account and Save Auth State<br><small>auth.setup.ts:19</small></td>
+  <td>Invoice Management › Filter Invoices by Status<br><small>specs/invoices.spec.ts:117</small></td>
   <td>flaky</td>
-  <td class="num">100%</td>
-  <td class="num"><span class="bar" style="--w:0%"></span>0%</td><td class="num"><span class="bar" style="--w:100%"></span>100%</td><td class="num"><span class="bar" style="--w:0%"></span>0%</td><td class="num"><span class="bar" style="--w:41%"></span>41%</td><td class="num"><span class="bar" style="--w:75%"></span>75%</td>
-  <td title="previous runs, most recent on the right">✅✅✅✅✅✅✅✅✅✅</td>
+  <td class="num">98%</td>
+  <td class="num"><span class="bar" style="--w:1%"></span>1%</td><td class="num"><span class="bar" style="--w:99%"></span>99%</td><td class="num"><span class="bar" style="--w:0%"></span>0%</td><td class="num"><span class="bar" style="--w:24%"></span>24%</td><td class="num"><span class="bar" style="--w:48%"></span>48%</td>
+  <td title="previous runs, most recent on the right">✅✅✅✅🎲✅✅✅✅✅</td>
 </tr>
 </tbody></table></div>
 <p class="status ok">✅ No blocking failures.</p>
 <h2>Error details</h2>
-<details><summary>User Registration and Authentication › Create Account and Save Auth State</summary>
-<pre>Error: expect(locator).toBeVisible() failed
+<details><summary>Invoice Management › Filter Invoices by Status</summary>
+<pre>Error: expect(locator).toBeHidden() failed
 
-Locator: getByText('Welcome Back')
-Expected: visible
-Timeout: 10000ms
-Error: element(s) not found
+Locator:  getByText('Overdue Client 1798487625381')
+Expected: hidden
+Received: visible
+Timeout:  30000ms
 
 Call log:
-  - Expect &quot;toBeVisible&quot; getByText('Welcome Back') with timeout 10000ms
-  - waiting for getByText('Welcome Back')</pre>
+  - Expect &quot;toBeHidden&quot; getByText('Overdue Client 1798487625381') with timeout 30000ms
+  - waiting for getByText('Overdue Client 1798487625381')
+    64 × locator resolved to &lt;p class=&quot;text-gray-300 mb-1&quot;&gt;Overdue Client 1798487625381&lt;/p&gt;
+       - unexpected value &quot;visible&quot;</pre>
 
 <small>model: jev-1.14.0</small>
 </details>
