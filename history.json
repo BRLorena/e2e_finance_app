@@ -3,12 +3,6 @@
   "tests": {
     "auth.setup.ts › User Registration and Authentication › Create Account and Save Auth State › setup": [
       {
-        "run": "48697847244",
-        "date": "2026-12-11T02:26:22.536Z",
-        "status": "passed",
-        "durationMs": 8655
-      },
-      {
         "run": "48918062379",
         "date": "2026-12-12T02:17:52.913Z",
         "status": "passed",
@@ -121,15 +115,15 @@
         "date": "2026-12-29T17:01:36.855Z",
         "status": "passed",
         "durationMs": 8809
+      },
+      {
+        "run": "52796009270",
+        "date": "2026-12-30T16:54:10.060Z",
+        "status": "passed",
+        "durationMs": 10228
       }
     ],
     "specs/dashboard.spec.ts › Dashboard Functionality › View Dashboard with Data › chromium": [
-      {
-        "run": "48697847244",
-        "date": "2026-12-11T02:26:22.536Z",
-        "status": "passed",
-        "durationMs": 934
-      },
       {
         "run": "48918062379",
         "date": "2026-12-12T02:17:52.913Z",
@@ -243,15 +237,15 @@
         "date": "2026-12-29T17:01:36.855Z",
         "status": "passed",
         "durationMs": 1048
+      },
+      {
+        "run": "52796009270",
+        "date": "2026-12-30T16:54:10.060Z",
+        "status": "passed",
+        "durationMs": 1293
       }
     ],
     "specs/dashboard.spec.ts › Dashboard Functionality › Filter Dashboard by Time Periods › chromium": [
-      {
-        "run": "48697847244",
-        "date": "2026-12-11T02:26:22.536Z",
-        "status": "passed",
-        "durationMs": 984
-      },
       {
         "run": "48918062379",
         "date": "2026-12-12T02:17:52.913Z",
@@ -365,15 +359,15 @@
         "date": "2026-12-29T17:01:36.855Z",
         "status": "passed",
         "durationMs": 1330
+      },
+      {
+        "run": "52796009270",
+        "date": "2026-12-30T16:54:10.060Z",
+        "status": "passed",
+        "durationMs": 1364
       }
     ],
     "specs/dashboard.spec.ts › Dashboard Functionality › Verify Net Income Calculation › chromium": [
-      {
-        "run": "48697847244",
-        "date": "2026-12-11T02:26:22.536Z",
-        "status": "passed",
-        "durationMs": 1032
-      },
       {
         "run": "48918062379",
         "date": "2026-12-12T02:17:52.913Z",
@@ -487,15 +481,15 @@
         "date": "2026-12-29T17:01:36.855Z",
         "status": "passed",
         "durationMs": 870
+      },
+      {
+        "run": "52796009270",
+        "date": "2026-12-30T16:54:10.060Z",
+        "status": "passed",
+        "durationMs": 910
       }
     ],
     "specs/dashboard.spec.ts › Dashboard Functionality › Verify Recent Activity Updates › chromium": [
-      {
-        "run": "48697847244",
-        "date": "2026-12-11T02:26:22.536Z",
-        "status": "passed",
-        "durationMs": 4619
-      },
       {
         "run": "48918062379",
         "date": "2026-12-12T02:17:52.913Z",
@@ -609,15 +603,15 @@
         "date": "2026-12-29T17:01:36.855Z",
         "status": "passed",
         "durationMs": 4967
+      },
+      {
+        "run": "52796009270",
+        "date": "2026-12-30T16:54:10.060Z",
+        "status": "passed",
+        "durationMs": 5062
       }
     ],
     "specs/dashboard.spec.ts › Dashboard Functionality › Verify Expenses by Category Visualization › chromium": [
-      {
-        "run": "48697847244",
-        "date": "2026-12-11T02:26:22.536Z",
-        "status": "passed",
-        "durationMs": 775
-      },
       {
         "run": "48918062379",
         "date": "2026-12-12T02:17:52.913Z",
@@ -731,15 +725,15 @@
         "date": "2026-12-29T17:01:36.855Z",
         "status": "passed",
         "durationMs": 835
+      },
+      {
+        "run": "52796009270",
+        "date": "2026-12-30T16:54:10.060Z",
+        "status": "passed",
+        "durationMs": 792
       }
     ],
     "specs/dashboard.spec.ts › Dashboard Functionality › Verify Invoices by Status Breakdown › chromium": [
-      {
-        "run": "48697847244",
-        "date": "2026-12-11T02:26:22.536Z",
-        "status": "passed",
-        "durationMs": 691
-      },
       {
         "run": "48918062379",
         "date": "2026-12-12T02:17:52.913Z",
@@ -853,15 +847,15 @@
         "date": "2026-12-29T17:01:36.855Z",
         "status": "passed",
         "durationMs": 798
+      },
+      {
+        "run": "52796009270",
+        "date": "2026-12-30T16:54:10.060Z",
+        "status": "passed",
+        "durationMs": 777
       }
     ],
     "specs/dashboard.spec.ts › Dashboard Functionality › Dashboard with Complete Data Verification › chromium": [
-      {
-        "run": "48697847244",
-        "date": "2026-12-11T02:26:22.536Z",
-        "status": "passed",
-        "durationMs": 1171
-      },
       {
         "run": "48918062379",
         "date": "2026-12-12T02:17:52.913Z",
@@ -975,15 +969,15 @@
         "date": "2026-12-29T17:01:36.855Z",
         "status": "passed",
         "durationMs": 1245
+      },
+      {
+        "run": "52796009270",
+        "date": "2026-12-30T16:54:10.060Z",
+        "status": "passed",
+        "durationMs": 1427
       }
     ],
     "specs/expenses.spec.ts › Expense Management › Add Valid Expense › chromium": [
-      {
-        "run": "48697847244",
-        "date": "2026-12-11T02:26:22.536Z",
-        "status": "passed",
-        "durationMs": 2805
-      },
       {
         "run": "48918062379",
         "date": "2026-12-12T02:17:52.913Z",
@@ -1097,15 +1091,15 @@
         "date": "2026-12-29T17:01:36.855Z",
         "status": "passed",
         "durationMs": 2892
+      },
+      {
+        "run": "52796009270",
+        "date": "2026-12-30T16:54:10.060Z",
+        "status": "passed",
+        "durationMs": 3029
       }
     ],
     "specs/expenses.spec.ts › Expense Management › Edit Existing Expense › chromium": [
-      {
-        "run": "48697847244",
-        "date": "2026-12-11T02:26:22.536Z",
-        "status": "passed",
-        "durationMs": 6339
-      },
       {
         "run": "48918062379",
         "date": "2026-12-12T02:17:52.913Z",
@@ -1219,15 +1213,15 @@
         "date": "2026-12-29T17:01:36.855Z",
         "status": "passed",
         "durationMs": 6835
+      },
+      {
+        "run": "52796009270",
+        "date": "2026-12-30T16:54:10.060Z",
+        "status": "passed",
+        "durationMs": 6618
       }
     ],
     "specs/expenses.spec.ts › Expense Management › Delete Expense › chromium": [
-      {
-        "run": "48697847244",
-        "date": "2026-12-11T02:26:22.536Z",
-        "status": "passed",
-        "durationMs": 1265
-      },
       {
         "run": "48918062379",
         "date": "2026-12-12T02:17:52.913Z",
@@ -1341,15 +1335,15 @@
         "date": "2026-12-29T17:01:36.855Z",
         "status": "passed",
         "durationMs": 1314
+      },
+      {
+        "run": "52796009270",
+        "date": "2026-12-30T16:54:10.060Z",
+        "status": "passed",
+        "durationMs": 1491
       }
     ],
     "specs/expenses.spec.ts › Expense Management › Filter Expenses by Category › chromium": [
-      {
-        "run": "48697847244",
-        "date": "2026-12-11T02:26:22.536Z",
-        "status": "passed",
-        "durationMs": 1905
-      },
       {
         "run": "48918062379",
         "date": "2026-12-12T02:17:52.913Z",
@@ -1463,15 +1457,15 @@
         "date": "2026-12-29T17:01:36.855Z",
         "status": "passed",
         "durationMs": 2290
+      },
+      {
+        "run": "52796009270",
+        "date": "2026-12-30T16:54:10.060Z",
+        "status": "passed",
+        "durationMs": 2194
       }
     ],
     "specs/incomes.spec.ts › Income Management › Add Valid Income Entry › chromium": [
-      {
-        "run": "48697847244",
-        "date": "2026-12-11T02:26:22.536Z",
-        "status": "passed",
-        "durationMs": 3082
-      },
       {
         "run": "48918062379",
         "date": "2026-12-12T02:17:52.913Z",
@@ -1585,15 +1579,15 @@
         "date": "2026-12-29T17:01:36.855Z",
         "status": "passed",
         "durationMs": 2830
+      },
+      {
+        "run": "52796009270",
+        "date": "2026-12-30T16:54:10.060Z",
+        "status": "passed",
+        "durationMs": 3127
       }
     ],
     "specs/incomes.spec.ts › Income Management › Add Recurring Income › chromium": [
-      {
-        "run": "48697847244",
-        "date": "2026-12-11T02:26:22.536Z",
-        "status": "passed",
-        "durationMs": 1374
-      },
       {
         "run": "48918062379",
         "date": "2026-12-12T02:17:52.913Z",
@@ -1707,15 +1701,15 @@
         "date": "2026-12-29T17:01:36.855Z",
         "status": "passed",
         "durationMs": 1758
+      },
+      {
+        "run": "52796009270",
+        "date": "2026-12-30T16:54:10.060Z",
+        "status": "passed",
+        "durationMs": 1659
       }
     ],
     "specs/incomes.spec.ts › Income Management › Edit Income Entry › chromium": [
-      {
-        "run": "48697847244",
-        "date": "2026-12-11T02:26:22.536Z",
-        "status": "passed",
-        "durationMs": 2652
-      },
       {
         "run": "48918062379",
         "date": "2026-12-12T02:17:52.913Z",
@@ -1829,15 +1823,15 @@
         "date": "2026-12-29T17:01:36.855Z",
         "status": "passed",
         "durationMs": 2789
+      },
+      {
+        "run": "52796009270",
+        "date": "2026-12-30T16:54:10.060Z",
+        "status": "passed",
+        "durationMs": 2715
       }
     ],
     "specs/incomes.spec.ts › Income Management › Delete Income Entry › chromium": [
-      {
-        "run": "48697847244",
-        "date": "2026-12-11T02:26:22.536Z",
-        "status": "passed",
-        "durationMs": 2751
-      },
       {
         "run": "48918062379",
         "date": "2026-12-12T02:17:52.913Z",
@@ -1951,15 +1945,15 @@
         "date": "2026-12-29T17:01:36.855Z",
         "status": "passed",
         "durationMs": 3118
+      },
+      {
+        "run": "52796009270",
+        "date": "2026-12-30T16:54:10.060Z",
+        "status": "passed",
+        "durationMs": 3289
       }
     ],
     "specs/incomes.spec.ts › Income Management › Filter Income by Category › chromium": [
-      {
-        "run": "48697847244",
-        "date": "2026-12-11T02:26:22.536Z",
-        "status": "passed",
-        "durationMs": 4551
-      },
       {
         "run": "48918062379",
         "date": "2026-12-12T02:17:52.913Z",
@@ -2073,15 +2067,15 @@
         "date": "2026-12-29T17:01:36.855Z",
         "status": "passed",
         "durationMs": 4820
+      },
+      {
+        "run": "52796009270",
+        "date": "2026-12-30T16:54:10.060Z",
+        "status": "passed",
+        "durationMs": 4847
       }
     ],
     "specs/invoices.spec.ts › Invoice Management › Create Complete Invoice › chromium": [
-      {
-        "run": "48697847244",
-        "date": "2026-12-11T02:26:22.536Z",
-        "status": "passed",
-        "durationMs": 1381
-      },
       {
         "run": "48918062379",
         "date": "2026-12-12T02:17:52.913Z",
@@ -2195,15 +2189,15 @@
         "date": "2026-12-29T17:01:36.855Z",
         "status": "passed",
         "durationMs": 2091
+      },
+      {
+        "run": "52796009270",
+        "date": "2026-12-30T16:54:10.060Z",
+        "status": "passed",
+        "durationMs": 1548
       }
     ],
     "specs/invoices.spec.ts › Invoice Management › Create Invoice with Auto-Generated Number › chromium": [
-      {
-        "run": "48697847244",
-        "date": "2026-12-11T02:26:22.536Z",
-        "status": "passed",
-        "durationMs": 1218
-      },
       {
         "run": "48918062379",
         "date": "2026-12-12T02:17:52.913Z",
@@ -2317,15 +2311,15 @@
         "date": "2026-12-29T17:01:36.855Z",
         "status": "passed",
         "durationMs": 1250
+      },
+      {
+        "run": "52796009270",
+        "date": "2026-12-30T16:54:10.060Z",
+        "status": "passed",
+        "durationMs": 1397
       }
     ],
     "specs/invoices.spec.ts › Invoice Management › Edit Existing Invoice › chromium": [
-      {
-        "run": "48697847244",
-        "date": "2026-12-11T02:26:22.536Z",
-        "status": "passed",
-        "durationMs": 2204
-      },
       {
         "run": "48918062379",
         "date": "2026-12-12T02:17:52.913Z",
@@ -2439,15 +2433,15 @@
         "date": "2026-12-29T17:01:36.855Z",
         "status": "passed",
         "durationMs": 1795
+      },
+      {
+        "run": "52796009270",
+        "date": "2026-12-30T16:54:10.060Z",
+        "status": "passed",
+        "durationMs": 2059
       }
     ],
     "specs/invoices.spec.ts › Invoice Management › Delete Invoice › chromium": [
-      {
-        "run": "48697847244",
-        "date": "2026-12-11T02:26:22.536Z",
-        "status": "passed",
-        "durationMs": 2094
-      },
       {
         "run": "48918062379",
         "date": "2026-12-12T02:17:52.913Z",
@@ -2561,15 +2555,15 @@
         "date": "2026-12-29T17:01:36.855Z",
         "status": "passed",
         "durationMs": 2709
+      },
+      {
+        "run": "52796009270",
+        "date": "2026-12-30T16:54:10.060Z",
+        "status": "passed",
+        "durationMs": 2252
       }
     ],
     "specs/invoices.spec.ts › Invoice Management › Filter Invoices by Status › chromium": [
-      {
-        "run": "48697847244",
-        "date": "2026-12-11T02:26:22.536Z",
-        "status": "passed",
-        "durationMs": 1678
-      },
       {
         "run": "48918062379",
         "date": "2026-12-12T02:17:52.913Z",
@@ -2683,15 +2677,15 @@
         "date": "2026-12-29T17:01:36.855Z",
         "status": "passed",
         "durationMs": 2370
+      },
+      {
+        "run": "52796009270",
+        "date": "2026-12-30T16:54:10.060Z",
+        "status": "passed",
+        "durationMs": 2274
       }
     ],
     "specs/seed.spec.ts › Test group › seed › chromium": [
-      {
-        "run": "48697847244",
-        "date": "2026-12-11T02:26:22.536Z",
-        "status": "passed",
-        "durationMs": 226
-      },
       {
         "run": "48918062379",
         "date": "2026-12-12T02:17:52.913Z",
@@ -2805,15 +2799,15 @@
         "date": "2026-12-29T17:01:36.855Z",
         "status": "passed",
         "durationMs": 190
+      },
+      {
+        "run": "52796009270",
+        "date": "2026-12-30T16:54:10.060Z",
+        "status": "passed",
+        "durationMs": 136
       }
     ],
     "specs/serial-example.spec.ts › Serial flow example › Step 1 — load dashboard › chromium": [
-      {
-        "run": "48697847244",
-        "date": "2026-12-11T02:26:22.536Z",
-        "status": "passed",
-        "durationMs": 373
-      },
       {
         "run": "48918062379",
         "date": "2026-12-12T02:17:52.913Z",
@@ -2927,15 +2921,15 @@
         "date": "2026-12-29T17:01:36.855Z",
         "status": "passed",
         "durationMs": 473
+      },
+      {
+        "run": "52796009270",
+        "date": "2026-12-30T16:54:10.060Z",
+        "status": "passed",
+        "durationMs": 490
       }
     ],
     "specs/serial-example.spec.ts › Serial flow example › Step 2 — navigate to expenses › chromium": [
-      {
-        "run": "48697847244",
-        "date": "2026-12-11T02:26:22.536Z",
-        "status": "passed",
-        "durationMs": 337
-      },
       {
         "run": "48918062379",
         "date": "2026-12-12T02:17:52.913Z",
@@ -3049,15 +3043,15 @@
         "date": "2026-12-29T17:01:36.855Z",
         "status": "passed",
         "durationMs": 491
+      },
+      {
+        "run": "52796009270",
+        "date": "2026-12-30T16:54:10.060Z",
+        "status": "passed",
+        "durationMs": 476
       }
     ],
     "specs/serial-example.spec.ts › Serial flow example › Step 3 — verify expense page loaded › chromium": [
-      {
-        "run": "48697847244",
-        "date": "2026-12-11T02:26:22.536Z",
-        "status": "passed",
-        "durationMs": 290
-      },
       {
         "run": "48918062379",
         "date": "2026-12-12T02:17:52.913Z",
@@ -3171,15 +3165,15 @@
         "date": "2026-12-29T17:01:36.855Z",
         "status": "passed",
         "durationMs": 275
+      },
+      {
+        "run": "52796009270",
+        "date": "2026-12-30T16:54:10.060Z",
+        "status": "passed",
+        "durationMs": 279
       }
     ],
     "specs/summary.spec.ts › Summary Page Functionality › View Complete Summary › chromium": [
-      {
-        "run": "48697847244",
-        "date": "2026-12-11T02:26:22.536Z",
-        "status": "passed",
-        "durationMs": 813
-      },
       {
         "run": "48918062379",
         "date": "2026-12-12T02:17:52.913Z",
@@ -3293,15 +3287,15 @@
         "date": "2026-12-29T17:01:36.855Z",
         "status": "passed",
         "durationMs": 974
+      },
+      {
+        "run": "52796009270",
+        "date": "2026-12-30T16:54:10.060Z",
+        "status": "passed",
+        "durationMs": 946
       }
     ],
     "specs/summary.spec.ts › Summary Page Functionality › Filter Summary by Time Period › chromium": [
-      {
-        "run": "48697847244",
-        "date": "2026-12-11T02:26:22.536Z",
-        "status": "passed",
-        "durationMs": 1376
-      },
       {
         "run": "48918062379",
         "date": "2026-12-12T02:17:52.913Z",
@@ -3415,15 +3409,15 @@
         "date": "2026-12-29T17:01:36.855Z",
         "status": "passed",
         "durationMs": 1467
+      },
+      {
+        "run": "52796009270",
+        "date": "2026-12-30T16:54:10.060Z",
+        "status": "passed",
+        "durationMs": 1487
       }
     ],
     "specs/summary.spec.ts › Summary Page Functionality › Verify Category Breakdowns › chromium": [
-      {
-        "run": "48697847244",
-        "date": "2026-12-11T02:26:22.536Z",
-        "status": "passed",
-        "durationMs": 723
-      },
       {
         "run": "48918062379",
         "date": "2026-12-12T02:17:52.913Z",
@@ -3537,15 +3531,15 @@
         "date": "2026-12-29T17:01:36.855Z",
         "status": "passed",
         "durationMs": 904
+      },
+      {
+        "run": "52796009270",
+        "date": "2026-12-30T16:54:10.060Z",
+        "status": "passed",
+        "durationMs": 837
       }
     ],
     "specs/ai-categorization.spec.ts › AI Expense Categorization › AI categorizes food-related expenses to \"Food & Dining\" › ai-tests": [
-      {
-        "run": "48697847244",
-        "date": "2026-12-11T02:26:22.536Z",
-        "status": "passed",
-        "durationMs": 2406
-      },
       {
         "run": "48918062379",
         "date": "2026-12-12T02:17:52.913Z",
@@ -3659,15 +3653,15 @@
         "date": "2026-12-29T17:01:36.855Z",
         "status": "passed",
         "durationMs": 2341
+      },
+      {
+        "run": "52796009270",
+        "date": "2026-12-30T16:54:10.060Z",
+        "status": "passed",
+        "durationMs": 2405
       }
     ],
     "specs/ai-categorization.spec.ts › AI Expense Categorization › AI categorizes transportation expenses to \"Transportation\" › ai-tests": [
-      {
-        "run": "48697847244",
-        "date": "2026-12-11T02:26:22.536Z",
-        "status": "passed",
-        "durationMs": 2158
-      },
       {
         "run": "48918062379",
         "date": "2026-12-12T02:17:52.913Z",
@@ -3781,15 +3775,15 @@
         "date": "2026-12-29T17:01:36.855Z",
         "status": "passed",
         "durationMs": 2136
+      },
+      {
+        "run": "52796009270",
+        "date": "2026-12-30T16:54:10.060Z",
+        "status": "passed",
+        "durationMs": 2310
       }
     ],
     "specs/ai-categorization.spec.ts › AI Expense Categorization › AI categorizes shopping expenses to \"Shopping\" › ai-tests": [
-      {
-        "run": "48697847244",
-        "date": "2026-12-11T02:26:22.536Z",
-        "status": "passed",
-        "durationMs": 2133
-      },
       {
         "run": "48918062379",
         "date": "2026-12-12T02:17:52.913Z",
@@ -3903,15 +3897,15 @@
         "date": "2026-12-29T17:01:36.855Z",
         "status": "passed",
         "durationMs": 1698
+      },
+      {
+        "run": "52796009270",
+        "date": "2026-12-30T16:54:10.060Z",
+        "status": "passed",
+        "durationMs": 2271
       }
     ],
     "specs/ai-categorization.spec.ts › AI Expense Categorization › AI categorization shows loading state during processing › ai-tests": [
-      {
-        "run": "48697847244",
-        "date": "2026-12-11T02:26:22.536Z",
-        "status": "passed",
-        "durationMs": 1809
-      },
       {
         "run": "48918062379",
         "date": "2026-12-12T02:17:52.913Z",
@@ -4025,15 +4019,15 @@
         "date": "2026-12-29T17:01:36.855Z",
         "status": "passed",
         "durationMs": 1877
+      },
+      {
+        "run": "52796009270",
+        "date": "2026-12-30T16:54:10.060Z",
+        "status": "passed",
+        "durationMs": 1391
       }
     ],
     "specs/ai-categorization.spec.ts › AI Expense Categorization › AI categorization works with vague descriptions › ai-tests": [
-      {
-        "run": "48697847244",
-        "date": "2026-12-11T02:26:22.536Z",
-        "status": "passed",
-        "durationMs": 1779
-      },
       {
         "run": "48918062379",
         "date": "2026-12-12T02:17:52.913Z",
@@ -4147,15 +4141,15 @@
         "date": "2026-12-29T17:01:36.855Z",
         "status": "passed",
         "durationMs": 1988
+      },
+      {
+        "run": "52796009270",
+        "date": "2026-12-30T16:54:10.060Z",
+        "status": "passed",
+        "durationMs": 1894
       }
     ],
     "specs/ai-insights.spec.ts › AI Financial Insights › Display AI-generated financial insights on Summary page › ai-tests": [
-      {
-        "run": "48697847244",
-        "date": "2026-12-11T02:26:22.536Z",
-        "status": "passed",
-        "durationMs": 2736
-      },
       {
         "run": "48918062379",
         "date": "2026-12-12T02:17:52.913Z",
@@ -4269,15 +4263,15 @@
         "date": "2026-12-29T17:01:36.855Z",
         "status": "passed",
         "durationMs": 2800
+      },
+      {
+        "run": "52796009270",
+        "date": "2026-12-30T16:54:10.060Z",
+        "status": "passed",
+        "durationMs": 2708
       }
     ],
     "specs/ai-insights.spec.ts › AI Financial Insights › AI insights identify top spending categories › ai-tests": [
-      {
-        "run": "48697847244",
-        "date": "2026-12-11T02:26:22.536Z",
-        "status": "passed",
-        "durationMs": 2670
-      },
       {
         "run": "48918062379",
         "date": "2026-12-12T02:17:52.913Z",
@@ -4391,15 +4385,15 @@
         "date": "2026-12-29T17:01:36.855Z",
         "status": "passed",
         "durationMs": 2894
+      },
+      {
+        "run": "52796009270",
+        "date": "2026-12-30T16:54:10.060Z",
+        "status": "passed",
+        "durationMs": 2877
       }
     ],
     "specs/ai-insights.spec.ts › AI Financial Insights › AI insights provide personalized recommendations › ai-tests": [
-      {
-        "run": "48697847244",
-        "date": "2026-12-11T02:26:22.536Z",
-        "status": "passed",
-        "durationMs": 2640
-      },
       {
         "run": "48918062379",
         "date": "2026-12-12T02:17:52.913Z",
@@ -4513,15 +4507,15 @@
         "date": "2026-12-29T17:01:36.855Z",
         "status": "passed",
         "durationMs": 3104
+      },
+      {
+        "run": "52796009270",
+        "date": "2026-12-30T16:54:10.060Z",
+        "status": "passed",
+        "durationMs": 2860
       }
     ],
     "specs/ai-insights.spec.ts › AI Financial Insights › Refresh AI insights functionality › ai-tests": [
-      {
-        "run": "48697847244",
-        "date": "2026-12-11T02:26:22.536Z",
-        "status": "passed",
-        "durationMs": 2847
-      },
       {
         "run": "48918062379",
         "date": "2026-12-12T02:17:52.913Z",
@@ -4635,15 +4629,15 @@
         "date": "2026-12-29T17:01:36.855Z",
         "status": "passed",
         "durationMs": 2864
+      },
+      {
+        "run": "52796009270",
+        "date": "2026-12-30T16:54:10.060Z",
+        "status": "passed",
+        "durationMs": 2900
       }
     ],
     "specs/ai-insights.spec.ts › AI Financial Insights › Collapse and expand AI insights › ai-tests": [
-      {
-        "run": "48697847244",
-        "date": "2026-12-11T02:26:22.536Z",
-        "status": "passed",
-        "durationMs": 2830
-      },
       {
         "run": "48918062379",
         "date": "2026-12-12T02:17:52.913Z",
@@ -4757,15 +4751,15 @@
         "date": "2026-12-29T17:01:36.855Z",
         "status": "passed",
         "durationMs": 2886
+      },
+      {
+        "run": "52796009270",
+        "date": "2026-12-30T16:54:10.060Z",
+        "status": "passed",
+        "durationMs": 2712
       }
     ],
     "specs/ai-multilanguage.spec.ts › Multilanguage Support › Switch language to Español and verify UI updates › ai-tests": [
-      {
-        "run": "48697847244",
-        "date": "2026-12-11T02:26:22.536Z",
-        "status": "passed",
-        "durationMs": 1083
-      },
       {
         "run": "48918062379",
         "date": "2026-12-12T02:17:52.913Z",
@@ -4879,15 +4873,15 @@
         "date": "2026-12-29T17:01:36.855Z",
         "status": "passed",
         "durationMs": 1163
+      },
+      {
+        "run": "52796009270",
+        "date": "2026-12-30T16:54:10.060Z",
+        "status": "passed",
+        "durationMs": 1129
       }
     ],
     "specs/ai-multilanguage.spec.ts › Multilanguage Support › AI categorization works in Español › ai-tests": [
-      {
-        "run": "48697847244",
-        "date": "2026-12-11T02:26:22.536Z",
-        "status": "passed",
-        "durationMs": 1964
-      },
       {
         "run": "48918062379",
         "date": "2026-12-12T02:17:52.913Z",
@@ -5001,15 +4995,15 @@
         "date": "2026-12-29T17:01:36.855Z",
         "status": "passed",
         "durationMs": 2134
+      },
+      {
+        "run": "52796009270",
+        "date": "2026-12-30T16:54:10.060Z",
+        "status": "passed",
+        "durationMs": 2142
       }
     ],
     "specs/ai-multilanguage.spec.ts › Multilanguage Support › Switch language to Português and verify UI updates › ai-tests": [
-      {
-        "run": "48697847244",
-        "date": "2026-12-11T02:26:22.536Z",
-        "status": "passed",
-        "durationMs": 1116
-      },
       {
         "run": "48918062379",
         "date": "2026-12-12T02:17:52.913Z",
@@ -5123,15 +5117,15 @@
         "date": "2026-12-29T17:01:36.855Z",
         "status": "passed",
         "durationMs": 1123
+      },
+      {
+        "run": "52796009270",
+        "date": "2026-12-30T16:54:10.060Z",
+        "status": "passed",
+        "durationMs": 1211
       }
     ],
     "specs/ai-multilanguage.spec.ts › Multilanguage Support › AI categorization works in Português › ai-tests": [
-      {
-        "run": "48697847244",
-        "date": "2026-12-11T02:26:22.536Z",
-        "status": "passed",
-        "durationMs": 1965
-      },
       {
         "run": "48918062379",
         "date": "2026-12-12T02:17:52.913Z",
@@ -5245,15 +5239,15 @@
         "date": "2026-12-29T17:01:36.855Z",
         "status": "passed",
         "durationMs": 2157
+      },
+      {
+        "run": "52796009270",
+        "date": "2026-12-30T16:54:10.060Z",
+        "status": "passed",
+        "durationMs": 2129
       }
     ],
     "specs/ai-multilanguage.spec.ts › Multilanguage Support › Switch language to Français and verify UI updates › ai-tests": [
-      {
-        "run": "48697847244",
-        "date": "2026-12-11T02:26:22.536Z",
-        "status": "passed",
-        "durationMs": 1127
-      },
       {
         "run": "48918062379",
         "date": "2026-12-12T02:17:52.913Z",
@@ -5367,15 +5361,15 @@
         "date": "2026-12-29T17:01:36.855Z",
         "status": "passed",
         "durationMs": 1118
+      },
+      {
+        "run": "52796009270",
+        "date": "2026-12-30T16:54:10.060Z",
+        "status": "passed",
+        "durationMs": 1095
       }
     ],
     "specs/ai-multilanguage.spec.ts › Multilanguage Support › AI categorization works in Français › ai-tests": [
-      {
-        "run": "48697847244",
-        "date": "2026-12-11T02:26:22.536Z",
-        "status": "passed",
-        "durationMs": 2061
-      },
       {
         "run": "48918062379",
         "date": "2026-12-12T02:17:52.913Z",
@@ -5489,15 +5483,15 @@
         "date": "2026-12-29T17:01:36.855Z",
         "status": "passed",
         "durationMs": 2330
+      },
+      {
+        "run": "52796009270",
+        "date": "2026-12-30T16:54:10.060Z",
+        "status": "passed",
+        "durationMs": 2215
       }
     ],
     "specs/ai-multilanguage.spec.ts › Multilanguage Support › Language persists across page navigation › ai-tests": [
-      {
-        "run": "48697847244",
-        "date": "2026-12-11T02:26:22.536Z",
-        "status": "passed",
-        "durationMs": 1349
-      },
       {
         "run": "48918062379",
         "date": "2026-12-12T02:17:52.913Z",
@@ -5611,15 +5605,15 @@
         "date": "2026-12-29T17:01:36.855Z",
         "status": "passed",
         "durationMs": 1698
+      },
+      {
+        "run": "52796009270",
+        "date": "2026-12-30T16:54:10.060Z",
+        "status": "passed",
+        "durationMs": 1443
       }
     ],
     "specs/ai-multilanguage.spec.ts › Multilanguage Support › AI insights are generated in Spanish › ai-tests": [
-      {
-        "run": "48697847244",
-        "date": "2026-12-11T02:26:22.536Z",
-        "status": "passed",
-        "durationMs": 3241
-      },
       {
         "run": "48918062379",
         "date": "2026-12-12T02:17:52.913Z",
@@ -5733,15 +5727,15 @@
         "date": "2026-12-29T17:01:36.855Z",
         "status": "passed",
         "durationMs": 3049
+      },
+      {
+        "run": "52796009270",
+        "date": "2026-12-30T16:54:10.060Z",
+        "status": "passed",
+        "durationMs": 3008
       }
     ],
     "specs/ai-natural-language.spec.ts › Natural Language Expense Parsing › Parse groceries with relative date: \"Spent $45.50 on groceries yesterday\" › ai-tests": [
-      {
-        "run": "48697847244",
-        "date": "2026-12-11T02:26:22.536Z",
-        "status": "passed",
-        "durationMs": 2160
-      },
       {
         "run": "48918062379",
         "date": "2026-12-12T02:17:52.913Z",
@@ -5855,15 +5849,15 @@
         "date": "2026-12-29T17:01:36.855Z",
         "status": "passed",
         "durationMs": 2231
+      },
+      {
+        "run": "52796009270",
+        "date": "2026-12-30T16:54:10.060Z",
+        "status": "passed",
+        "durationMs": 2259
       }
     ],
     "specs/ai-natural-language.spec.ts › Natural Language Expense Parsing › Parse transportation expense: \"Uber ride to airport for $32\" › ai-tests": [
-      {
-        "run": "48697847244",
-        "date": "2026-12-11T02:26:22.536Z",
-        "status": "passed",
-        "durationMs": 2114
-      },
       {
         "run": "48918062379",
         "date": "2026-12-12T02:17:52.913Z",
@@ -5977,15 +5971,15 @@
         "date": "2026-12-29T17:01:36.855Z",
         "status": "passed",
         "durationMs": 2235
+      },
+      {
+        "run": "52796009270",
+        "date": "2026-12-30T16:54:10.060Z",
+        "status": "passed",
+        "durationMs": 2285
       }
     ],
     "specs/ai-natural-language.spec.ts › Natural Language Expense Parsing › Parse coffee purchase with time reference: \"Coffee at Starbucks $6.50 this morning\" › ai-tests": [
-      {
-        "run": "48697847244",
-        "date": "2026-12-11T02:26:22.536Z",
-        "status": "passed",
-        "durationMs": 2096
-      },
       {
         "run": "48918062379",
         "date": "2026-12-12T02:17:52.913Z",
@@ -6099,6 +6093,12 @@
         "date": "2026-12-29T17:01:36.855Z",
         "status": "passed",
         "durationMs": 2194
+      },
+      {
+        "run": "52796009270",
+        "date": "2026-12-30T16:54:10.060Z",
+        "status": "passed",
+        "durationMs": 2283
       }
     ]
   }
